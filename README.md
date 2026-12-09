@@ -35,8 +35,8 @@ python -m http.server 8000
 
 ## Before going live — replace placeholders
 
-- `index.html`: company name "Northwind", taglines, project names/descriptions, stats numbers
-- `index.html`: contact email `hello@example.com` (two places: link text and `mailto:`)
-- `index.html`: footer social links (Twitter / LinkedIn / GitHub)
-- `assets/css/style.css`: `.thumb-1/2/3` gradient placeholders — swap in real project images via `background: url(...)`
+- `index.html`: game names and descriptions in the "Our Games" section
+- `index.html`: stats numbers in the About section
+- `index.html`: footer social links (Twitter / Discord / GitHub)
+- `assets/css/style.css`: `.thumb-1/2/3` gradient placeholders — swap in real game art via `background: url(...)`
 - `index.html`: `<title>` and `<meta name="description">` for SEO
